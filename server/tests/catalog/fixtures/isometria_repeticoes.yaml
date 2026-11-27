@@ -1,0 +1,25 @@
+# Erro de coerência: exercises[1] é isometria (método «por_tempo») com unidade de
+# repetições; a regra do T-016 exige «segundos».
+exercises:
+  - uuid: "030a1214-7efe-4c48-9441-208a452b77cd"
+    name: "Supino reto com halteres"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: iniciante
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "5e2f0d64-9c1b-4a77-8bb4-0f6e93a06c88"
+    name: "Prancha lateral"
+    pattern: core
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [coluna_lombar]
+    allowed_methods: [por_tempo]
+    suggested_method: por_tempo
+    can_be_main_lift: false

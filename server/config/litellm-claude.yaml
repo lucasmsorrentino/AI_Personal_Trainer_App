@@ -1,0 +1,28 @@
+# Aliases de tarefa → modelo para a MEDIDA do T-136: o planner no Claude Opus
+# 5.5. Este arquivo não é o de produção (config/litellm.yaml, que também põe o planner no Claude, com a Z.ai de reserva):
+# ele só é usado pela rodada do experimento, com --config no planner_eval.
+#
+# Sem fallback de propósito: na medida, falha do provedor conta como falha, e
+# não como resposta de outro modelo. A chave nunca fica no git: a entrada
+# referencia a variável de ambiente com os.environ/<NOME>.
+#
+# Preço preenchido (03/11/2026): US$ 4 por milhão de tokens de entrada e US$ 20
+# por milhão de saída, com o raciocínio contando como saída. Aqui o custo de
+# referência é o custo real: a rodada gasta o crédito de API do Claude.
+model_list:
+  - model_name: planner
+    litellm_params:
+      model: anthropic/claude-opus-5-5
+      api_base: https://api.anthropic.com
+      api_key: os.environ/ANTHROPIC_API_KEY
+      input_cost_per_token: 0.000004
+      output_cost_per_token: 0.00002
+      # O plano real (5 dias × 3 versões) passou de 16 mil tokens de resposta
+      # (T-069) e o raciocínio do Opus conta como saída: o dobro da folga do
+      # GLM, para o JSON não voltar cortado.
+      max_tokens: 64000
+      timeout: 900
+      # Como o schema estrito viaja para este provedor (T-136): em
+      # output_config.format, o formato da API da Anthropic no LiteLLM. O
+      # raciocínio fica no esforço padrão (medium): thinking: disabled dá 400.
+      structured_output: output_config

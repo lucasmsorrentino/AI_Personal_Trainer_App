@@ -1,0 +1,2 @@
+# A chave privada age nunca entra no git (T-028); ela mora fora do notebook.
+age.key

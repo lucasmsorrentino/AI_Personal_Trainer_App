@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 664' role='img' aria-label='The app trains offline; the home server plans, syncs and stores everything' font-size='13' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect width='760' height='664' fill='#0d1117'/>
+<defs><marker id='arq-arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#8b949e'/></marker></defs>
+<text x='24' y='30' font-size='15' font-weight='600' fill='#f0f6fc'>The app trains offline; the home server plans, syncs and stores everything</text>
+<text x='24' y='50' font-size='11.5' fill='#8b949e'>In blue, what this project builds; everything else is reused.</text>
+<rect x='24' y='64' width='712' height='128' rx='8' fill='#161b22' stroke='#30363d' stroke-width='1'/>
+<text x='40' y='86' font-weight='600' fill='#e6edf3'>Android phone · reaches the home server over Tailscale</text>
+<rect x='40' y='104' width='200' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='52' y='128' font-weight='600' fill='#e6edf3'>Health Connect</text>
+<text x='52' y='144' font-size='11.5' fill='#8b949e'>Mi Fitness data</text>
+<rect x='280' y='104' width='440' height='72' rx='8' fill='#58a6ff' fill-opacity='0.15' stroke='#58a6ff' stroke-width='2'/>
+<text x='292' y='128' font-weight='600' fill='#e6edf3'>Personal app (fork of the wger app)</text>
+<text x='292' y='144' font-size='11.5' fill='#e6edf3'>offline training on SQLite, timer and checklist</text>
+<text x='292' y='160' font-size='11.5' fill='#e6edf3'>Personal tab: chat, approvals and reports</text>
+<rect x='24' y='272' width='712' height='216' rx='8' fill='#161b22' stroke='#30363d' stroke-width='1'/>
+<text x='40' y='294' font-weight='600' fill='#e6edf3'>Home server · Linux · Docker</text>
+<rect x='40' y='312' width='208' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='52' y='336' font-weight='600' fill='#e6edf3'>PowerSync</text>
+<text x='52' y='352' font-size='11.5' fill='#8b949e'>offline sync for the app</text>
+<rect x='276' y='312' width='208' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='288' y='336' font-weight='600' fill='#e6edf3'>wger (Django + REST)</text>
+<text x='288' y='352' font-size='11.5' fill='#8b949e'>routines, logs and measurements</text>
+<rect x='512' y='312' width='208' height='72' rx='8' fill='#58a6ff' fill-opacity='0.15' stroke='#58a6ff' stroke-width='2'/>
+<text x='524' y='336' font-weight='600' fill='#e6edf3'>Coach (FastAPI)</text>
+<text x='524' y='352' font-size='11.5' fill='#e6edf3'>planner and autoregulation</text>
+<text x='524' y='368' font-size='11.5' fill='#e6edf3'>chat, reports and scheduler</text>
+<rect x='40' y='416' width='444' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='52' y='440' font-weight='600' fill='#e6edf3'>PostgreSQL</text>
+<text x='52' y='456' font-size='11.5' fill='#8b949e'>wger, PowerSync and Coach data</text>
+<rect x='24' y='528' width='712' height='112' rx='8' fill='#161b22' stroke='#30363d' stroke-width='1'/>
+<text x='40' y='550' font-weight='600' fill='#e6edf3'>External services</text>
+<rect x='40' y='568' width='208' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='52' y='592' font-weight='600' fill='#e6edf3'>Google Drive</text>
+<text x='52' y='608' font-size='11.5' fill='#8b949e'>encrypted daily backup</text>
+<rect x='512' y='568' width='208' height='56' rx='8' fill='none' stroke='#8b949e' stroke-width='1.25'/>
+<text x='524' y='592' font-weight='600' fill='#e6edf3'>LLM via LiteLLM</text>
+<text x='524' y='608' font-size='11.5' fill='#8b949e'>provider configured in YAML</text>
+<g fill='none' stroke='#8b949e' stroke-width='1.25'><path d='M240 132H278' marker-end='url(#arq-arrow)'/><path d='M280 150H262V340H250' marker-start='url(#arq-arrow)' marker-end='url(#arq-arrow)'/><path d='M380 176V310' marker-end='url(#arq-arrow)'/><path d='M616 176V310' marker-end='url(#arq-arrow)'/><path d='M512 340H486' marker-end='url(#arq-arrow)'/><path d='M144 368V414' marker-end='url(#arq-arrow)'/><path d='M380 368V414' marker-end='url(#arq-arrow)'/><path d='M560 384V444H486' marker-end='url(#arq-arrow)'/><path d='M220 472V566' marker-end='url(#arq-arrow)'/><path d='M656 384V566' marker-end='url(#arq-arrow)'/></g>
+<text x='270' y='236' font-size='11.5' fill='#8b949e'>offline sync</text>
+<text x='388' y='252' font-size='11.5' fill='#8b949e'>routines and login</text>
+<text x='624' y='252' font-size='11.5' fill='#8b949e'>chat and reports</text>
+<text x='228' y='512' font-size='11.5' fill='#8b949e'>daily pg_dump</text>
+<text x='664' y='512' font-size='11.5' fill='#8b949e'>prompts</text>
+</svg>

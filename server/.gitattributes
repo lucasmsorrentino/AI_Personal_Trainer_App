@@ -1,0 +1,15 @@
+# Fim de linha LF nos scripts e configs que rodam nos containers (T-035).
+# Neste PC o git usa core.autocrlf=true: o índice guarda LF, mas todo checkout
+# grava CRLF. Arquivos de deploy/ montados nos containers falham com
+# «bad interpreter» (T-008). Regras abaixo garantem LF no checkout em qualquer
+# máquina; regras mais específicas vencem a primeira linha.
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.conf text eol=lf
+deploy/** text eol=lf
+backup/** text eol=lf
+Dockerfile text eol=lf
+compose.yaml text eol=lf

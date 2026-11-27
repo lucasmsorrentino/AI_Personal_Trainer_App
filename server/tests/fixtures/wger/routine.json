@@ -1,0 +1,11 @@
+{
+  "created": "2026-11-08T03:39:19.148622-03:00",
+  "description": "Rotina gravada pelo T-008 para validar a API 2.7",
+  "end": "2026-11-22",
+  "fit_in_week": true,
+  "id": 7,
+  "is_public": false,
+  "is_template": false,
+  "name": "T-008 mesociclo de prova",
+  "start": "2026-10-26"
+}

@@ -1,0 +1,555 @@
+# Catálogo mini de testes (T-014, SPEC-001).
+# Exercícios fictícios: as UUIDs foram geradas para os testes e não existem no wger.
+# Cobre todo padrão de movimento e dá exercício para os quatro blocos da sessão.
+# É o catálogo com que coach/domain/examples/valid_3x_full_body.json cumpre toda regra da spec;
+# desde o T-052 traz também as alternativas do exemplo, copiadas de catalog/exercises.yaml
+# com as mesmas UUIDs reais do wger.
+# Desde o T-175 o exemplo cumpre também a regra do nível do exercício: tudo o que ele traz fora do
+# preparo e da prevenção articular é de nível intermediário, o do perfil de exemplo. O Treino B
+# traz a prancha com remada de kettlebell, com a UUID real do wger, no lugar da caminhada com carga
+# unilateral: o catálogo do planejador não tem exercício de carregar.
+exercises:
+  # --- Força: básicos (podem ser o «básico» do bloco de força) ---
+  - uuid: "ba481fe3-f2f7-4165-979f-c7d6bddd3c61"
+    name: "Agachamento livre com barra"
+    pattern: dominante_de_joelho
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra, anilhas, rack]
+    level: intermediario
+    loaded_regions: [joelho, quadril, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "c38c6191-de07-4038-a12c-89ac7736b0c3"
+    name: "Levantamento terra romeno com barra"
+    pattern: dominante_de_quadril
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra, anilhas]
+    level: intermediario
+    loaded_regions: [quadril, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "030a1214-7efe-4c48-9441-208a452b77cd"
+    name: "Supino reto com halteres"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: intermediario
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "09985320-0f02-45df-a497-a0614d81c9a5"
+    name: "Remada curvada com barra"
+    pattern: puxar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra, anilhas]
+    level: intermediario
+    loaded_regions: [ombro, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "fe79653b-7241-43f4-859f-3efe0bf4d761"
+    name: "Desenvolvimento com halteres em pé"
+    pattern: empurrar_vertical
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: intermediario
+    loaded_regions: [ombro, cotovelo, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "16a40257-71f2-400e-a414-34b5f0346328"
+    name: "Barra fixa pronada"
+    pattern: puxar_vertical
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra_fixa]
+    level: intermediario
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+
+  # --- Unilateral e estabilidade ---
+  - uuid: "a3f53507-f032-406d-a75f-e1b06a31901e"
+    name: "Agachamento búlgaro com halteres"
+    pattern: dominante_de_joelho
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: intermediario
+    loaded_regions: [joelho, quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "9c4bec57-8cc2-41b7-99db-4b023aad485c"
+    name: "Afundo reverso com halteres"
+    pattern: dominante_de_joelho
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: intermediario
+    loaded_regions: [joelho]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "bbccff1d-d6e2-4615-9990-f85116a917f2"
+    name: "Levantamento terra unilateral com halter"
+    pattern: dominante_de_quadril
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: intermediario
+    loaded_regions: [quadril, coluna_lombar]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "3748c278-04fd-417e-ad6c-4427db5c0264"
+    name: "Remada unilateral com halter apoiada no banco"
+    pattern: puxar_horizontal
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: iniciante
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "768e0703-a04d-4d97-89ce-a49cd6be2b06" # wger: Single Arm Plank to Row
+    name: "Prancha com remada de kettlebell (um braço)"
+    pattern: anti_rotacao
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [kettlebell]
+    level: intermediario
+    loaded_regions: [coluna_lombar, ombro, punho_mao]
+    allowed_methods: [por_dificuldade]
+    suggested_method: por_dificuldade
+    can_be_main_lift: false
+  - uuid: "c7f55ab9-915d-4edc-afb1-d09dbe5e5a2c"
+    name: "Pallof press com elástico"
+    pattern: anti_rotacao
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [elastico]
+    level: intermediario
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+
+  # --- Preparo: equilíbrio, mobilidade e ativação ---
+  - uuid: "25f682f0-6148-49da-83d5-6bd340e4c8de"
+    name: "Equilíbrio unipodal"
+    pattern: equilibrio
+    laterality: unilateral
+    unit: segundos
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe]
+    allowed_methods: [por_dificuldade]
+    suggested_method: por_dificuldade
+    can_be_main_lift: false
+  - uuid: "60ae88f3-581a-40cc-aa41-da7cf52cab1a"
+    name: "Mobilidade de tornozelo com joelho à parede"
+    pattern: mobilidade
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: []
+    mobility_region: tornozelo
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "823eb01b-5d5b-4d6b-b930-8027d4d5586e"
+    name: "Rotação torácica em quatro apoios"
+    pattern: mobilidade
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: []
+    mobility_region: coluna_toracica
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "95829678-c0bc-4e40-a52a-c2f9a307b7c7"
+    name: "Mobilidade de quadril 90/90"
+    pattern: mobilidade
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: []
+    mobility_region: quadril
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "18222eda-70df-4019-a06c-3959dd9090ba"
+    name: "Deslizamento escapular na parede"
+    pattern: mobilidade
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: []
+    mobility_region: ombro_escapula
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "76d78b59-e045-4c36-9442-02af791accde"
+    name: "Ponte de glúteo"
+    pattern: dominante_de_quadril
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+
+  # --- Prevenção ---
+  - uuid: "1a1397d4-a7e2-498d-818c-16cf5d161041"
+    name: "Rotação externa de ombro com elástico"
+    pattern: manguito
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [elastico]
+    level: iniciante
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "c16cbdd8-fd9e-4edc-a775-497c843caaed"
+    name: "Abdução de quadril deitado de lado"
+    pattern: gluteo_medio
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "9c41e6fe-36f3-4083-8294-a2c0a97ed635"
+    name: "Elevação de panturrilha unilateral"
+    pattern: panturrilha_tibial
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "cf624664-efc5-40a7-a2e2-801f616fe9b8"
+    name: "Elevação de tibial apoiado na parede"
+    pattern: panturrilha_tibial
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "b43d6239-db1e-42e2-9506-70af449fa356"
+    name: "Prancha frontal"
+    pattern: core
+    laterality: bilateral
+    unit: segundos
+    equipment: []
+    level: intermediario
+    loaded_regions: [coluna_lombar, ombro]
+    allowed_methods: [por_tempo]
+    suggested_method: por_tempo
+    can_be_main_lift: false
+  - uuid: "4f7d8b5e-088d-42b7-9f0d-7a4749fad9ef"
+    name: "Dead bug alternado"
+    pattern: core
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: []
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+
+  # --- Alternativas do exemplo (T-052, RF-18): copiadas de catalog/exercises.yaml,
+  #     com as mesmas UUIDs, para o exemplo passar no validador completo ---
+  - uuid: "b7c6a444-90ea-4f5b-9fea-748311606eaa" # wger: Dumbbell Goblet Squat
+    name: "Agachamento taça com halter"
+    pattern: dominante_de_joelho
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [joelho, quadril]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: true
+  - uuid: "8a3e08ab-4e97-4aee-897a-60d8693b9b43" # wger: Dumbbell Split Squat
+    name: "Agachamento em passada com halteres"
+    pattern: dominante_de_joelho
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [joelho, quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "7ce489d2-1948-46de-aa80-277b2ca737aa" # wger: Bulgarian split squats left
+    name: "Agachamento búlgaro com apoio no banco"
+    pattern: dominante_de_joelho
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [banco]
+    level: iniciante
+    loaded_regions: [joelho, quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "65d12ecf-54b8-466d-a412-e55c396cad69" # wger: Dumbbell Romanian Deadlift
+    name: "Terra romeno com halteres"
+    pattern: dominante_de_quadril
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [quadril, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "af77220c-098c-47c2-9f8c-92a651998903" # wger: Dumbbell Hip Thrust
+    name: "Elevação pélvica com halter e costas no banco"
+    pattern: dominante_de_quadril
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: iniciante
+    loaded_regions: [quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "957ca37c-b6d7-4c30-8ba9-9512b0fa2659" # wger: Single Leg RDL
+    name: "Terra romeno unilateral com peso corporal"
+    pattern: dominante_de_quadril
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [quadril, coluna_lombar]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "3717d144-7815-4a97-9a56-956fb889c996" # wger: Bench Press
+    name: "Supino reto com barra"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra, anilhas, banco]
+    level: intermediario
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "e4966cb8-9089-4595-9c78-99a27821e6ff" # wger: Dumbbell Floor Press
+    name: "Supino no chão com halteres"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "f4467e9a-9bb1-4e93-bec6-10a5d7738ffb" # wger: Overhead Press
+    name: "Desenvolvimento em pé com barra"
+    pattern: empurrar_vertical
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra, anilhas]
+    level: intermediario
+    loaded_regions: [ombro, cotovelo, coluna_lombar]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "0ecfec6f-5d0f-4e8a-8d37-f6203a8923b8" # wger: Seated Cable Row
+    name: "Remada sentada na polia"
+    pattern: puxar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [polia]
+    level: iniciante
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "8d56eb18-b000-41ff-8b31-c74df3a4b34b" # wger: Inverted Rows
+    name: "Remada invertida"
+    pattern: puxar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [barra_fixa]
+    level: iniciante
+    loaded_regions: [ombro, punho_mao]
+    allowed_methods: [dupla_progressao, por_dificuldade]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "81015468-545f-4170-9b46-701afe77848e" # wger: Alternative DB Gorilla rows
+    name: "Remada gorila alternada com halteres"
+    pattern: puxar_horizontal
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: intermediario
+    loaded_regions: [ombro, coluna_lombar]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "55b9d286-c4cc-4a29-97ad-58cb13c2bb7e" # wger: Wide-grip Pulldown
+    name: "Puxada alta aberta na polia"
+    pattern: puxar_vertical
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [polia]
+    level: iniciante
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "b6c19c36-34be-4d9f-8c07-8bdf9ab3ba1a" # wger: Suitcase Carry
+    name: "Caminhada unilateral com halter"
+    pattern: carregar
+    laterality: unilateral
+    unit: segundos
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [punho_mao, quadril, coluna_lombar]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "6349365e-e901-4280-a1b7-65734986f47d" # wger: Bird Dog
+    name: "Bird dog"
+    pattern: anti_rotacao
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [coluna_lombar, quadril, ombro]
+    allowed_methods: [por_dificuldade]
+    suggested_method: por_dificuldade
+    can_be_main_lift: false
+  - uuid: "f9880802-e5bd-4143-97f6-d0ee82ba9dd2" # wger: Single-Leg Balance with Eyes Closed
+    name: "Equilíbrio em um apoio com olhos fechados"
+    pattern: equilibrio
+    laterality: unilateral
+    unit: segundos
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe, quadril]
+    allowed_methods: [por_dificuldade]
+    suggested_method: por_dificuldade
+    can_be_main_lift: false
+  - uuid: "fa5252d3-973c-4b35-9324-a02460545283" # wger: ankle dorsiflexion rocks
+    name: "Mobilidade de tornozelo meio ajoelhado"
+    pattern: mobilidade
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe, joelho]
+    mobility_region: tornozelo
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "164b83aa-195e-4eed-b820-b81df950d9bb" # wger: Open Book
+    name: "Rotação torácica (livro aberto) ajoelhado ao lado da parede"
+    pattern: mobilidade
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [coluna_toracica, ombro]
+    mobility_region: coluna_toracica
+    allowed_methods: [por_amplitude]
+    suggested_method: por_amplitude
+    can_be_main_lift: false
+  - uuid: "aa3b4ebe-6dee-45ad-a345-cf2acebf4159" # wger: Lying Rotator Cuff Exercise
+    name: "Rotação externa deitado com halter"
+    pattern: manguito
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [halteres]
+    level: iniciante
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "dc3a2072-abc3-4ef9-b8e6-f5ae6b11bc7f" # wger: Cable External Rotation
+    name: "Rotação externa na polia"
+    pattern: manguito
+    laterality: unilateral
+    unit: repeticoes
+    equipment: [polia]
+    level: iniciante
+    loaded_regions: [ombro]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "ca3ca5d0-5231-4420-ad06-fa3d32693a1b" # wger: Clamshell
+    name: "Concha"
+    pattern: gluteo_medio
+    laterality: unilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [quadril]
+    allowed_methods: [dupla_progressao]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "58ca3e51-ea64-4771-a74a-a74d29f5c40c" # wger: Double Leg Calf Raise
+    name: "Panturrilha em dois apoios"
+    pattern: panturrilha_tibial
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [tornozelo_pe]
+    allowed_methods: [dupla_progressao, por_dificuldade]
+    suggested_method: dupla_progressao
+    can_be_main_lift: false
+  - uuid: "d4db2355-4c99-4d80-a179-6aeced7c7fed" # wger: Deadbug
+    name: "Dead bug"
+    pattern: core
+    laterality: bilateral
+    unit: repeticoes
+    equipment: []
+    level: iniciante
+    loaded_regions: [coluna_lombar]
+    allowed_methods: [por_dificuldade, dupla_progressao]
+    suggested_method: por_dificuldade
+    can_be_main_lift: false
+  - uuid: "d059c63d-0a81-48a3-912a-44070c0def2e" # wger: Hollow Hold
+    name: "Canoinha (hollow)"
+    pattern: core
+    laterality: bilateral
+    unit: segundos
+    equipment: []
+    level: iniciante
+    loaded_regions: [coluna_lombar]
+    allowed_methods: [por_tempo]
+    suggested_method: por_tempo
+    can_be_main_lift: false

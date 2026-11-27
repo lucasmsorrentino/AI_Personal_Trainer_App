@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-27T20:00:00-03:00",
+  "exercise": 687,
+  "id": "01a1b9e2-0cb1-7a78-a328-2ad91c5f62a1",
+  "iteration": null,
+  "next_log": null,
+  "repetitions": "10.00",
+  "repetitions_target": null,
+  "repetitions_unit": 1,
+  "rest": null,
+  "rest_target": null,
+  "rir": null,
+  "rir_target": null,
+  "routine": null,
+  "session": "01a1b9dd-366f-75a3-a73b-9a43530a2e14",
+  "slot_entry": null,
+  "weight": "40.00",
+  "weight_target": null,
+  "weight_unit": 1
+}

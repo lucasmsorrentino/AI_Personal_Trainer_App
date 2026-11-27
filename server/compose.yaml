@@ -1,0 +1,328 @@
+# Compose da stack do AI Personal Trainer.
+#
+# Derivado de wger-project/docker (branch master, commit bd7851e2c065f504f820ffcdee42e9a8329cf0a3,
+# 24/10/2026): docker-compose.yml + services/postgres.yaml + services/powersync.yaml +
+# services/redis.yaml + config/nginx.conf + config/prod.env. wger 2.7.0; todas as imagens
+# fixadas por tag, nada de `latest`.
+#
+# Mudanças locais (marcadas com "# PERSONAL:" nos trechos):
+# - um único `.env` na raiz (template `.env.example`), não `config/prod.env`;
+# - Postgres inicializa os schemas `powersync` e `coach` com usuários próprios
+#   (`deploy/postgres/01-init-schemas.sh`); o Coach não lê nenhum outro schema;
+# - healthcheck e `restart: unless-stopped` em TODOS os serviços (o celery beat não tem
+#   ping: o healthcheck dele só confere que o processo principal está vivo);
+# - healthcheck do `celery_worker` mira só o próprio nó e tem janela maior (interval 1m,
+#   timeout 30s): o padrão do oficial estourava o timeout sob carga do notebook (T-067);
+# - portas publicadas apenas em loopback (127.0.0.1), para o `tailscale serve`
+#   (`deploy/tailscale-serve.sh`) e o smoke (`deploy/smoke.py`);
+# - serviço `coach`, build local, publica a 8080 só no loopback do host
+#   (`COACH_HTTP_PORT`, como wger e PowerSync), para o `tailscale serve`;
+# - serviço `backup`, build local (`backup/Dockerfile`): pg_dump diário cifrado com
+#   age + rclone para fora de casa, com teste de restauração no dia 1º;
+# - `TZ` do db vem do fuso do projeto, não do Europe/Berlin do oficial.
+# - web, celery_worker e celery_beat rodam a imagem derivada `local/wger-texto`, construída
+#   de `deploy/wger/` sobre a original: a série ganha a coluna de texto da carga
+#   (`weight_text`); veja docs/DEPLOY.md, «wger com a coluna de texto».
+#
+# As tabelas do wger ficam no schema `public` do banco `wger`, como no compose oficial:
+# a publicação `powersync` criada pela migration do wger referencia `public.<tabela>`,
+# e mover o Django para outro schema exigiria mudar código upstream (fora do escopo).
+
+services:
+  web:
+    # PERSONAL: imagem derivada com a coluna de texto da carga (deploy/wger/)
+    build: ./deploy/wger
+    image: local/wger-texto:2.7.0
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    depends_on:
+      db:
+        condition: service_healthy
+      cache:
+        condition: service_healthy
+    env_file:
+      - .env
+    volumes:
+      - static:/home/wger/static
+      - media:/home/wger/media
+    expose:
+      - 8000
+    # Give gunicorn time to finish in-flight requests on shutdown
+    stop_grace_period: 60s
+    healthcheck:
+      # GET (não --spider/HEAD, que polui o log do gunicorn) no endpoint de versão
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "-O", "/dev/null",
+             "http://localhost:8000/api/v2/version/"]
+      interval: 10s
+      timeout: 5s
+      start_period: 300s
+      retries: 5
+    restart: unless-stopped
+
+  db:
+    image: docker.io/postgres:15.17-alpine
+    shm_size: 256mb
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    env_file:
+      - .env
+    environment:
+      # PERSONAL: fuso do projeto, default America/Sao_Paulo (oficial: Europe/Berlin).
+      # O TIME_ZONE do wger precisa estar certo ANTES da primeira migração e nunca
+      # mais muda — ver docs/DEPLOY.md.
+      - TZ=${TIME_ZONE:-America/Sao_Paulo}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data/
+      # PERSONAL: schemas e usuários do powersync e do coach
+      - ./deploy/postgres/01-init-schemas.sh:/docker-entrypoint-initdb.d/01-init-schemas.sh:ro
+    expose:
+      - 5432
+    command: [
+      "postgres",
+      "-c", "wal_level=logical",
+      "-c", "shared_buffers=256MB",
+      "-c", "effective_cache_size=768MB",
+      "-c", "work_mem=8MB",
+      "-c", "random_page_cost=1.1",
+      "-c", "max_connections=30"
+    ]
+    healthcheck:
+      # Via TCP: o initdb inicial só escuta no socket unix; sem -h o healthcheck
+      # daria pronto antes dos outros containers conseguirem conectar.
+      test: ["CMD-SHELL", "pg_isready -h localhost -U \"$$POSTGRES_USER\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  cache:
+    image: docker.io/redis:8.10.3
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    expose:
+      - 6379
+    volumes:
+      # PERSONAL: config em deploy/ (derivação mínima da config oficial)
+      - ./deploy/redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - redis-data:/data
+    command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  powersync:
+    image: docker.io/journeyapps/powersync-service:1.28.1
+    depends_on:
+      db:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    # Serviço unificado: API + worker de replicação no mesmo container
+    command: ["start", "-r", "unified"]
+    volumes:
+      # PERSONAL: pasta de config em deploy/powersync (powersync.yaml + sync_rules.yaml)
+      - ./deploy/powersync:/config:ro
+    env_file:
+      - .env
+    environment:
+      - POWERSYNC_CONFIG_PATH=/config/powersync.yaml
+      - PS_JWKS_URL=http://web:8000/api/v2/powersync-keys
+    expose:
+      # API
+      - 8080
+      # Prometheus metrics
+      - 9090
+    # PERSONAL: loopback para o tailscale serve (HTTPS 8443) e o smoke
+    ports:
+      - "127.0.0.1:${POWERSYNC_HTTP_PORT:-8082}:8080"
+    healthcheck:
+      # Liveness oficial do PowerSync (docs › self-hosting › Health Checks)
+      test: ["CMD", "node", "-e",
+             "fetch('http://localhost:8080/probes/liveness').then(r=>r.ok?process.exit(0):process.exit(1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+
+  nginx:
+    image: docker.io/nginx:1.30.6
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    depends_on:
+      - web
+      - powersync
+    volumes:
+      # PERSONAL: config em deploy/nginx (derivação fiel da oficial)
+      - ./deploy/nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - static:/wger/static:ro
+      - media:/wger/media:ro
+    # PERSONAL: loopback para o tailscale serve (HTTPS 443) e o smoke; o oficial
+    # publicava 80:80 no host — aqui nenhuma porta sai da máquina
+    ports:
+      - "127.0.0.1:${WGER_HTTP_PORT:-8081}:80"
+    healthcheck:
+      test: ["CMD", "service", "nginx", "status"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  coach:
+    # PERSONAL: serviço do projeto — build local; a 8080 é publicada só no
+    # loopback do host (COACH_HTTP_PORT), para o tailscale serve
+    build: .
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    env_file:
+      - .env
+    environment:
+      - COACH_PROFILE_PATH=/run/coach/profile.yaml
+    volumes:
+      - ./profile.yaml:/run/coach/profile.yaml:ro
+    ports:
+      - "127.0.0.1:${COACH_HTTP_PORT:-8083}:8080"
+    expose:
+      - 8080
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request;urllib.request.urlopen('http://localhost:8080/health', timeout=5)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+
+  celery_worker:
+    # PERSONAL: imagem derivada com a coluna de texto da carga (deploy/wger/)
+    build: ./deploy/wger
+    image: local/wger-texto:2.7.0
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    command: /start-worker
+    env_file:
+      - .env
+    volumes:
+      - media:/home/wger/media
+    depends_on:
+      web:
+        condition: service_healthy
+    healthcheck:
+      # PERSONAL: T-067 — o ping do oficial (interval 10s, timeout 5s) estourava o timeout
+      # sob carga (ExitCode -1 em build/pg_restore; T-030) e o beat não subia no 1º up -d.
+      # Janela: timeout 30s cobre a checagem real (2,8–4,4 s ocioso, mais o boot do processo
+      # sob carga); interval 1m corta o custo de CPU; retries 3 + start_period 60s convergem
+      # no primeiro `up -d` pós-boot.
+      test: ["CMD-SHELL", "celery -A wger inspect ping -d celery@$$HOSTNAME --timeout 10"]
+      interval: 1m
+      timeout: 30s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+
+  celery_beat:
+    # PERSONAL: imagem derivada com a coluna de texto da carga (deploy/wger/)
+    build: ./deploy/wger
+    image: local/wger-texto:2.7.0
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    command: /start-beat
+    volumes:
+      - celery-beat:/home/wger/beat/
+    env_file:
+      - .env
+    depends_on:
+      celery_worker:
+        condition: service_healthy
+    healthcheck:
+      # PERSONAL: o beat não responde a `celery inspect ping`; confere apenas que o
+      # processo principal (PID 1, o próprio beat) segue vivo
+      test: ["CMD-SHELL", "kill -0 1"]
+      interval: 1m
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+
+  backup:
+    # PERSONAL: backup diário criptografado (T-028) — pg_dump do banco inteiro
+    # (public, powersync e coach) → age → rclone para fora de casa (P-12).
+    # Nenhum provedor fixo no código: o destino é o remote do rclone no .env
+    # (pasta própria no Google Drive, P-18). O agendamento está em
+    # backup/scheduler.sh: todo dia às 02:00 no fuso do projeto e, no dia 1º,
+    # o teste mensal de restauração — veja docs/BACKUP.md.
+    build: ./backup
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 3
+    env_file:
+      - .env
+    environment:
+      - TZ=${TIME_ZONE:-America/Sao_Paulo}
+      - BACKUP_TZ=${TIME_ZONE:-America/Sao_Paulo}
+      - BACKUP_HORA=${BACKUP_HORA:-02:00}
+    volumes:
+      # rclone.conf do notebook — montado SOMENTE neste serviço de backup
+      - ${BACKUP_RCLONE_CONFIG:?defina BACKUP_RCLONE_CONFIG no .env (docs/BACKUP.md)}:/run/backup/rclone.conf:ro
+      # pasta da chave privada age (default ./backup/keys; age.key fora do git).
+      # A chave mora fora do notebook e entra aqui só para o teste mensal.
+      - ${BACKUP_AGE_KEY_DIR:-./backup/keys}:/run/backup/keys:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      # confere que o agendador segue vivo (mesma ideia do celery_beat)
+      test: ["CMD-SHELL", "pgrep -f '[s]cheduler.sh'"]
+      interval: 1m
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  postgres-data:
+  celery-beat:
+  redis-data:
+  media:
+  static:
+
+networks:
+  default:
+    name: wger_network

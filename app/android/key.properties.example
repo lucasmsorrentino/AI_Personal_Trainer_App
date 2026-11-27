@@ -1,0 +1,15 @@
+# Modelo da assinatura de release do fork (T-005).
+#
+# Copie este arquivo para android/key.properties (na pasta android/, ao lado deste modelo)
+# e preencha os valores. O key.properties real fica FORA do git (.gitignore).
+# Sem ele, o build de release cai na assinatura de debug, com um aviso no log.
+# Como gerar a keystore: docs/BUILD.md.
+#
+# storeFile:     caminho da keystore (.jks) — absoluto, ou relativo a android/app/
+# storePassword: senha da keystore
+# keyAlias:      apelido da chave
+# keyPassword:   senha da chave
+storeFile=
+storePassword=
+keyAlias=
+keyPassword=

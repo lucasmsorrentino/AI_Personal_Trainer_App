@@ -1,0 +1,2 @@
+# A chave privada nunca entra no contexto de build da imagem.
+keys/

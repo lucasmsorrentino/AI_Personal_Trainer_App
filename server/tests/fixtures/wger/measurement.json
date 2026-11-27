@@ -1,0 +1,107 @@
+{
+  "count": 8,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": "fd7a5261-4928-5df2-a9be-8d70894e4a92",
+      "category": "3b7dde8f-c419-570c-88ae-a79732853d4a",
+      "date": "2026-11-18T08:00:00-03:00",
+      "value": 9.0,
+      "notes": "",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "sessao": "B",
+        "momento": "pos"
+      }
+    },
+    {
+      "id": "d3ce61b0-154a-5791-9464-a75e17a7ab92",
+      "category": "389b382f-4c64-5ef8-8029-3209ed9a86ac",
+      "date": "2026-11-18T06:45:00-03:00",
+      "value": 0.0,
+      "notes": "",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "momento": "pre"
+      }
+    },
+    {
+      "id": "bd1ec4e4-f606-5c95-bb7b-84574b8871f3",
+      "category": "844352ce-5c8d-583b-869b-c80e0ab88dcd",
+      "date": "2026-11-18T06:45:00-03:00",
+      "value": 2.0,
+      "notes": "",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "momento": "pre"
+      }
+    },
+    {
+      "id": "86038043-dfae-5de1-ba71-4e42897822cc",
+      "category": "3b7dde8f-c419-570c-88ae-a79732853d4a",
+      "date": "2026-11-16T08:05:00-03:00",
+      "value": 7.0,
+      "notes": "pesado nas costas",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "sessao": "A",
+        "momento": "pos"
+      }
+    },
+    {
+      "id": "5296a75e-41b9-5e56-9891-45d11259a1c4",
+      "category": "ae0791b3-d842-5786-a84d-1f57c0ff2a9e",
+      "date": "2026-11-16T08:05:00-03:00",
+      "value": 4.0,
+      "notes": "ombro direito",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "regiao": "ombro_direito",
+        "momento": "pos"
+      }
+    },
+    {
+      "id": "f5ddc3f4-6f96-5e29-a3df-fcc388166d1a",
+      "category": "ae0791b3-d842-5786-a84d-1f57c0ff2a9e",
+      "date": "2026-11-16T06:50:00-03:00",
+      "value": 2.0,
+      "notes": "ombro direito",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "regiao": "ombro_direito",
+        "momento": "pre"
+      }
+    },
+    {
+      "id": "c2f54161-3f84-56aa-9c02-61e701020aa7",
+      "category": "844352ce-5c8d-583b-869b-c80e0ab88dcd",
+      "date": "2026-11-16T06:50:00-03:00",
+      "value": 4.0,
+      "notes": "",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "momento": "pre"
+      }
+    },
+    {
+      "id": "32f63009-ab30-5e2f-a017-b0a5c66bea1f",
+      "category": "389b382f-4c64-5ef8-8029-3209ed9a86ac",
+      "date": "2026-11-16T06:50:00-03:00",
+      "value": 3.0,
+      "notes": "",
+      "source": "user",
+      "external_id": null,
+      "extra_data": {
+        "momento": "pre"
+      }
+    }
+  ]
+}

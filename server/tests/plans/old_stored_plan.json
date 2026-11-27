@@ -1,0 +1,664 @@
+{
+  "progression_weeks": 5,
+  "days": [
+    {
+      "weekday": "segunda",
+      "exercises": [
+        {
+          "exercise_id": "60ae88f3-581a-40cc-aa41-da7cf52cab1a",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "fa5252d3-973c-4b35-9324-a02460545283"
+          ]
+        },
+        {
+          "exercise_id": "823eb01b-5d5b-4d6b-b930-8027d4d5586e",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 6,
+          "range_max": 8,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "164b83aa-195e-4eed-b820-b81df950d9bb"
+          ]
+        },
+        {
+          "exercise_id": "76d78b59-e045-4c36-9442-02af791accde",
+          "block": "preparo",
+          "pattern": "dominante_de_quadril",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 10,
+          "range_max": 12,
+          "target_rir": 4,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "Ativação de glúteo, sem carga.",
+          "version": "curta",
+          "alternatives": [
+            "af77220c-098c-47c2-9f8c-92a651998903"
+          ]
+        },
+        {
+          "exercise_id": "25f682f0-6148-49da-83d5-6bd340e4c8de",
+          "block": "preparo",
+          "pattern": "equilibrio",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_dificuldade",
+          "unit": "segundos",
+          "sets": 2,
+          "range_min": 20,
+          "range_max": 30,
+          "target_rir": 4,
+          "rest_seconds": 15,
+          "superset_group": "",
+          "notes": "Apoio unipodal com olhos abertos.",
+          "version": "curta",
+          "alternatives": [
+            "f9880802-e5bd-4143-97f6-d0ee82ba9dd2"
+          ]
+        },
+        {
+          "exercise_id": "ba481fe3-f2f7-4165-979f-c7d6bddd3c61",
+          "block": "forca",
+          "pattern": "dominante_de_joelho",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 150,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "b7c6a444-90ea-4f5b-9fea-748311606eaa"
+          ]
+        },
+        {
+          "exercise_id": "030a1214-7efe-4c48-9441-208a452b77cd",
+          "block": "forca",
+          "pattern": "empurrar_horizontal",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 120,
+          "superset_group": "",
+          "notes": "",
+          "version": "media",
+          "alternatives": [
+            "3717d144-7815-4a97-9a56-956fb889c996",
+            "e4966cb8-9089-4595-9c78-99a27821e6ff"
+          ]
+        },
+        {
+          "exercise_id": "bbccff1d-d6e2-4615-9990-f85116a917f2",
+          "block": "unilateral_estabilidade",
+          "pattern": "dominante_de_quadril",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 60,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "957ca37c-b6d7-4c30-8ba9-9512b0fa2659"
+          ]
+        },
+        {
+          "exercise_id": "3748c278-04fd-417e-ad6c-4427db5c0264",
+          "block": "unilateral_estabilidade",
+          "pattern": "puxar_horizontal",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 12,
+          "target_rir": 2,
+          "rest_seconds": 45,
+          "superset_group": "A",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "81015468-545f-4170-9b46-701afe77848e"
+          ]
+        },
+        {
+          "exercise_id": "c7f55ab9-915d-4edc-afb1-d09dbe5e5a2c",
+          "block": "unilateral_estabilidade",
+          "pattern": "anti_rotacao",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 30,
+          "superset_group": "A",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "6349365e-e901-4280-a1b7-65734986f47d"
+          ]
+        },
+        {
+          "exercise_id": "1a1397d4-a7e2-498d-818c-16cf5d161041",
+          "block": "prevencao",
+          "pattern": "manguito",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 10,
+          "range_max": 12,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "aa3b4ebe-6dee-45ad-a345-cf2acebf4159",
+            "dc3a2072-abc3-4ef9-b8e6-f5ae6b11bc7f"
+          ]
+        },
+        {
+          "exercise_id": "b43d6239-db1e-42e2-9506-70af449fa356",
+          "block": "prevencao",
+          "pattern": "core",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "por_tempo",
+          "unit": "segundos",
+          "sets": 2,
+          "range_min": 30,
+          "range_max": 40,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "d059c63d-0a81-48a3-912a-44070c0def2e"
+          ]
+        }
+      ]
+    },
+    {
+      "weekday": "quarta",
+      "exercises": [
+        {
+          "exercise_id": "95829678-c0bc-4e40-a52a-c2f9a307b7c7",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 5,
+          "range_max": 6,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "164b83aa-195e-4eed-b820-b81df950d9bb"
+          ]
+        },
+        {
+          "exercise_id": "18222eda-70df-4019-a06c-3959dd9090ba",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "fa5252d3-973c-4b35-9324-a02460545283"
+          ]
+        },
+        {
+          "exercise_id": "76d78b59-e045-4c36-9442-02af791accde",
+          "block": "preparo",
+          "pattern": "dominante_de_quadril",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 10,
+          "range_max": 12,
+          "target_rir": 4,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "Ativação de glúteo, sem carga.",
+          "version": "curta",
+          "alternatives": [
+            "af77220c-098c-47c2-9f8c-92a651998903"
+          ]
+        },
+        {
+          "exercise_id": "25f682f0-6148-49da-83d5-6bd340e4c8de",
+          "block": "preparo",
+          "pattern": "equilibrio",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_dificuldade",
+          "unit": "segundos",
+          "sets": 2,
+          "range_min": 20,
+          "range_max": 30,
+          "target_rir": 4,
+          "rest_seconds": 15,
+          "superset_group": "",
+          "notes": "Apoio unipodal com olhos abertos.",
+          "version": "curta",
+          "alternatives": [
+            "f9880802-e5bd-4143-97f6-d0ee82ba9dd2"
+          ]
+        },
+        {
+          "exercise_id": "c38c6191-de07-4038-a12c-89ac7736b0c3",
+          "block": "forca",
+          "pattern": "dominante_de_quadril",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 150,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "65d12ecf-54b8-466d-a412-e55c396cad69"
+          ]
+        },
+        {
+          "exercise_id": "16a40257-71f2-400e-a414-34b5f0346328",
+          "block": "forca",
+          "pattern": "puxar_vertical",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 120,
+          "superset_group": "",
+          "notes": "",
+          "version": "media",
+          "alternatives": [
+            "55b9d286-c4cc-4a29-97ad-58cb13c2bb7e"
+          ]
+        },
+        {
+          "exercise_id": "a3f53507-f032-406d-a75f-e1b06a31901e",
+          "block": "unilateral_estabilidade",
+          "pattern": "dominante_de_joelho",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 60,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "8a3e08ab-4e97-4aee-897a-60d8693b9b43"
+          ]
+        },
+        {
+          "exercise_id": "eef123c5-933a-410d-9dff-acd5fcaa9cb6",
+          "block": "unilateral_estabilidade",
+          "pattern": "carregar",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_tempo",
+          "unit": "segundos",
+          "sets": 3,
+          "range_min": 30,
+          "range_max": 40,
+          "target_rir": 2,
+          "rest_seconds": 45,
+          "superset_group": "",
+          "notes": "Tronco alto, sem inclinar para o lado da carga.",
+          "version": "completa",
+          "alternatives": [
+            "b6c19c36-34be-4d9f-8c07-8bdf9ab3ba1a"
+          ]
+        },
+        {
+          "exercise_id": "c16cbdd8-fd9e-4edc-a775-497c843caaed",
+          "block": "prevencao",
+          "pattern": "gluteo_medio",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 12,
+          "range_max": 15,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "A",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "ca3ca5d0-5231-4420-ad06-fa3d32693a1b"
+          ]
+        },
+        {
+          "exercise_id": "cf624664-efc5-40a7-a2e2-801f616fe9b8",
+          "block": "prevencao",
+          "pattern": "panturrilha_tibial",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 12,
+          "range_max": 15,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "A",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "58ca3e51-ea64-4771-a74a-a74d29f5c40c"
+          ]
+        }
+      ]
+    },
+    {
+      "weekday": "sexta",
+      "exercises": [
+        {
+          "exercise_id": "60ae88f3-581a-40cc-aa41-da7cf52cab1a",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "fa5252d3-973c-4b35-9324-a02460545283"
+          ]
+        },
+        {
+          "exercise_id": "823eb01b-5d5b-4d6b-b930-8027d4d5586e",
+          "block": "preparo",
+          "pattern": "mobilidade",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_amplitude",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 6,
+          "range_max": 8,
+          "target_rir": 4,
+          "rest_seconds": 0,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "164b83aa-195e-4eed-b820-b81df950d9bb"
+          ]
+        },
+        {
+          "exercise_id": "76d78b59-e045-4c36-9442-02af791accde",
+          "block": "preparo",
+          "pattern": "dominante_de_quadril",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 10,
+          "range_max": 12,
+          "target_rir": 4,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "Ativação de glúteo, sem carga.",
+          "version": "curta",
+          "alternatives": [
+            "af77220c-098c-47c2-9f8c-92a651998903"
+          ]
+        },
+        {
+          "exercise_id": "25f682f0-6148-49da-83d5-6bd340e4c8de",
+          "block": "preparo",
+          "pattern": "equilibrio",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "por_dificuldade",
+          "unit": "segundos",
+          "sets": 2,
+          "range_min": 20,
+          "range_max": 30,
+          "target_rir": 4,
+          "rest_seconds": 15,
+          "superset_group": "",
+          "notes": "Apoio unipodal com olhos abertos.",
+          "version": "curta",
+          "alternatives": [
+            "f9880802-e5bd-4143-97f6-d0ee82ba9dd2"
+          ]
+        },
+        {
+          "exercise_id": "09985320-0f02-45df-a497-a0614d81c9a5",
+          "block": "forca",
+          "pattern": "puxar_horizontal",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 120,
+          "superset_group": "",
+          "notes": "",
+          "version": "curta",
+          "alternatives": [
+            "0ecfec6f-5d0f-4e8a-8d37-f6203a8923b8",
+            "8d56eb18-b000-41ff-8b31-c74df3a4b34b"
+          ]
+        },
+        {
+          "exercise_id": "fe79653b-7241-43f4-859f-3efe0bf4d761",
+          "block": "forca",
+          "pattern": "empurrar_vertical",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "carga_por_esforco",
+          "unit": "repeticoes",
+          "sets": 4,
+          "range_min": 4,
+          "range_max": 6,
+          "target_rir": 2,
+          "rest_seconds": 120,
+          "superset_group": "",
+          "notes": "",
+          "version": "media",
+          "alternatives": [
+            "f4467e9a-9bb1-4e93-bec6-10a5d7738ffb"
+          ]
+        },
+        {
+          "exercise_id": "9c4bec57-8cc2-41b7-99db-4b023aad485c",
+          "block": "unilateral_estabilidade",
+          "pattern": "dominante_de_joelho",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 60,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "7ce489d2-1948-46de-aa80-277b2ca737aa"
+          ]
+        },
+        {
+          "exercise_id": "bbccff1d-d6e2-4615-9990-f85116a917f2",
+          "block": "unilateral_estabilidade",
+          "pattern": "dominante_de_quadril",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 60,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "957ca37c-b6d7-4c30-8ba9-9512b0fa2659"
+          ]
+        },
+        {
+          "exercise_id": "c7f55ab9-915d-4edc-afb1-d09dbe5e5a2c",
+          "block": "unilateral_estabilidade",
+          "pattern": "anti_rotacao",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 3,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 2,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "6349365e-e901-4280-a1b7-65734986f47d"
+          ]
+        },
+        {
+          "exercise_id": "9c41e6fe-36f3-4083-8294-a2c0a97ed635",
+          "block": "prevencao",
+          "pattern": "panturrilha_tibial",
+          "laterality": "unilateral",
+          "starting_side": "esquerdo",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 12,
+          "range_max": 15,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "58ca3e51-ea64-4771-a74a-a74d29f5c40c"
+          ]
+        },
+        {
+          "exercise_id": "4f7d8b5e-088d-42b7-9f0d-7a4749fad9ef",
+          "block": "prevencao",
+          "pattern": "core",
+          "laterality": "bilateral",
+          "starting_side": "ambos",
+          "method": "dupla_progressao",
+          "unit": "repeticoes",
+          "sets": 2,
+          "range_min": 8,
+          "range_max": 10,
+          "target_rir": 3,
+          "rest_seconds": 30,
+          "superset_group": "",
+          "notes": "",
+          "version": "completa",
+          "alternatives": [
+            "d4db2355-4c99-4d80-a179-6aeced7c7fed"
+          ]
+        }
+      ]
+    }
+  ],
+  "rationale": "Três sessões de corpo inteiro (segunda, quarta e sexta), com dias de descanso entre elas. Cada sessão abre com mobilidade, ativação e equilíbrio, faz dois básicos de força em 4 séries de 4 a 6 repetições com 2 na reserva, segue com trabalho unilateral e anti-rotação ou carregamento e fecha com prevenção de ombro, quadril, tornozelo e core. Na semana, puxar soma 11 séries contra 8 de empurrar, joelho e quadril ficam em 10 séries cada e o unilateral responde por 12 das 20 séries de pernas. Unilaterais começam pelo lado mais fraco indicado no perfil. Escolha a carga da semana 1 pelo RIR alvo; quando bater o topo da faixa em todas as séries, suba o menor incremento."
+}

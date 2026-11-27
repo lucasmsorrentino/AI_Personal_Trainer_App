@@ -1,0 +1,11 @@
+{
+  "config": {},
+  "description": "",
+  "id": 20,
+  "is_rest": true,
+  "name": "Descanso",
+  "need_logs_to_advance": false,
+  "order": 2,
+  "routine": 7,
+  "type": "custom"
+}

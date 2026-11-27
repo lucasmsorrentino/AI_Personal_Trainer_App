@@ -1,0 +1,790 @@
+[
+  {
+    "date": "2026-10-26",
+    "day": {
+      "config": {},
+      "description": "Membros inferiores",
+      "id": 19,
+      "is_rest": false,
+      "name": "Forca A",
+      "need_logs_to_advance": false,
+      "order": 1,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 1,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Superset agachamento + terra",
+        "exercises": [
+          627,
+          615
+        ],
+        "is_superset": true,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 615,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "120",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 4,
+            "slot_entry_id": 25,
+            "text_repr": "4 Sets, 8 Reps @ 2 RiR 120s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          },
+          {
+            "comment": "",
+            "exercise": 627,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "6",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "180",
+            "rir": null,
+            "rpe": null,
+            "sets": 1,
+            "slot_entry_id": 26,
+            "text_repr": "6 Reps 180s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      },
+      {
+        "comment": "Desenvolvimento 8-12",
+        "exercises": [
+          687
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 687,
+            "max_repetitions": "12",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "90",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 3,
+            "slot_entry_id": 27,
+            "text_repr": "3 Sets, 8-12 Reps @ 2 RiR 90s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "day": {
+      "config": {},
+      "description": "",
+      "id": 20,
+      "is_rest": true,
+      "name": "Descanso",
+      "need_logs_to_advance": false,
+      "order": 2,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 1,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-10-28",
+    "day": {
+      "config": {},
+      "description": "Empurrar + core",
+      "id": 21,
+      "is_rest": false,
+      "name": "Forca B",
+      "need_logs_to_advance": false,
+      "order": 3,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 1,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Prancha 30-60s",
+        "exercises": [
+          458
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "isometria: repeticao em segundos",
+            "exercise": 458,
+            "max_repetitions": "60",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "30",
+            "repetitions_rounding": null,
+            "repetitions_unit": 3,
+            "rest": "60",
+            "rir": null,
+            "rpe": null,
+            "sets": 3,
+            "slot_entry_id": 28,
+            "text_repr": "3 Sets, 30-60 Seconds 60s rest",
+            "type": "iso",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "day": null,
+    "iteration": 1,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-10-30",
+    "day": null,
+    "iteration": 1,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-10-31",
+    "day": null,
+    "iteration": 1,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-01",
+    "day": null,
+    "iteration": 1,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-02",
+    "day": {
+      "config": {},
+      "description": "Membros inferiores",
+      "id": 19,
+      "is_rest": false,
+      "name": "Forca A",
+      "need_logs_to_advance": false,
+      "order": 1,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 2,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Superset agachamento + terra",
+        "exercises": [
+          627,
+          615
+        ],
+        "is_superset": true,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 615,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "120",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 4,
+            "slot_entry_id": 25,
+            "text_repr": "4 Sets, 8 Reps @ 2 RiR 120s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          },
+          {
+            "comment": "",
+            "exercise": 627,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "6",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "180",
+            "rir": null,
+            "rpe": null,
+            "sets": 1,
+            "slot_entry_id": 26,
+            "text_repr": "6 Reps 180s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      },
+      {
+        "comment": "Desenvolvimento 8-12",
+        "exercises": [
+          687
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 687,
+            "max_repetitions": "12",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "90",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 3,
+            "slot_entry_id": 27,
+            "text_repr": "3 Sets, 8-12 Reps @ 2 RiR 90s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "day": {
+      "config": {},
+      "description": "",
+      "id": 20,
+      "is_rest": true,
+      "name": "Descanso",
+      "need_logs_to_advance": false,
+      "order": 2,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 2,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-04",
+    "day": {
+      "config": {},
+      "description": "Empurrar + core",
+      "id": 21,
+      "is_rest": false,
+      "name": "Forca B",
+      "need_logs_to_advance": false,
+      "order": 3,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 2,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Prancha 30-60s",
+        "exercises": [
+          458
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "isometria: repeticao em segundos",
+            "exercise": 458,
+            "max_repetitions": "60",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "30",
+            "repetitions_rounding": null,
+            "repetitions_unit": 3,
+            "rest": "60",
+            "rir": null,
+            "rpe": null,
+            "sets": 3,
+            "slot_entry_id": 28,
+            "text_repr": "3 Sets, 30-60 Seconds 60s rest",
+            "type": "iso",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "day": null,
+    "iteration": 2,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-06",
+    "day": null,
+    "iteration": 2,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-07",
+    "day": null,
+    "iteration": 2,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-08",
+    "day": null,
+    "iteration": 2,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-09",
+    "day": {
+      "config": {},
+      "description": "Membros inferiores",
+      "id": 19,
+      "is_rest": false,
+      "name": "Forca A",
+      "need_logs_to_advance": false,
+      "order": 1,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 3,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Superset agachamento + terra",
+        "exercises": [
+          627,
+          615
+        ],
+        "is_superset": true,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 615,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "120",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 4,
+            "slot_entry_id": 25,
+            "text_repr": "4 Sets, 8 Reps @ 2 RiR 120s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          },
+          {
+            "comment": "",
+            "exercise": 627,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "6",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "180",
+            "rir": null,
+            "rpe": null,
+            "sets": 1,
+            "slot_entry_id": 26,
+            "text_repr": "6 Reps 180s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      },
+      {
+        "comment": "Desenvolvimento 8-12",
+        "exercises": [
+          687
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 687,
+            "max_repetitions": "12",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "90",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 3,
+            "slot_entry_id": 27,
+            "text_repr": "3 Sets, 8-12 Reps @ 2 RiR 90s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "day": {
+      "config": {},
+      "description": "",
+      "id": 20,
+      "is_rest": true,
+      "name": "Descanso",
+      "need_logs_to_advance": false,
+      "order": 2,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 3,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-11",
+    "day": {
+      "config": {},
+      "description": "Empurrar + core",
+      "id": 21,
+      "is_rest": false,
+      "name": "Forca B",
+      "need_logs_to_advance": false,
+      "order": 3,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 3,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Prancha 30-60s",
+        "exercises": [
+          458
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "isometria: repeticao em segundos",
+            "exercise": 458,
+            "max_repetitions": "60",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "30",
+            "repetitions_rounding": null,
+            "repetitions_unit": 3,
+            "rest": "60",
+            "rir": null,
+            "rpe": null,
+            "sets": 3,
+            "slot_entry_id": 28,
+            "text_repr": "3 Sets, 30-60 Seconds 60s rest",
+            "type": "iso",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "day": null,
+    "iteration": 3,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-13",
+    "day": null,
+    "iteration": 3,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-14",
+    "day": null,
+    "iteration": 3,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-15",
+    "day": null,
+    "iteration": 3,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-16",
+    "day": {
+      "config": {},
+      "description": "Membros inferiores",
+      "id": 19,
+      "is_rest": false,
+      "name": "Forca A",
+      "need_logs_to_advance": false,
+      "order": 1,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 4,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Superset agachamento + terra",
+        "exercises": [
+          627,
+          615
+        ],
+        "is_superset": true,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 615,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "120",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 2,
+            "slot_entry_id": 25,
+            "text_repr": "2 Sets, 8 Reps @ 2 RiR 120s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          },
+          {
+            "comment": "",
+            "exercise": 627,
+            "max_repetitions": null,
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "6",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "180",
+            "rir": null,
+            "rpe": null,
+            "sets": 1,
+            "slot_entry_id": 26,
+            "text_repr": "6 Reps 180s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      },
+      {
+        "comment": "Desenvolvimento 8-12",
+        "exercises": [
+          687
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "",
+            "exercise": 687,
+            "max_repetitions": "12",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "8",
+            "repetitions_rounding": null,
+            "repetitions_unit": 1,
+            "rest": "90",
+            "rir": "2",
+            "rpe": "8",
+            "sets": 3,
+            "slot_entry_id": 27,
+            "text_repr": "3 Sets, 8-12 Reps @ 2 RiR 90s rest",
+            "type": "normal",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "day": {
+      "config": {},
+      "description": "",
+      "id": 20,
+      "is_rest": true,
+      "name": "Descanso",
+      "need_logs_to_advance": false,
+      "order": 2,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 4,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-18",
+    "day": {
+      "config": {},
+      "description": "Empurrar + core",
+      "id": 21,
+      "is_rest": false,
+      "name": "Forca B",
+      "need_logs_to_advance": false,
+      "order": 3,
+      "routine": 7,
+      "type": "custom"
+    },
+    "iteration": 4,
+    "label": null,
+    "slots": [
+      {
+        "comment": "Prancha 30-60s",
+        "exercises": [
+          458
+        ],
+        "is_superset": false,
+        "sets": [
+          {
+            "comment": "isometria: repeticao em segundos",
+            "exercise": 458,
+            "max_repetitions": "60",
+            "max_rest": null,
+            "max_rir": null,
+            "max_sets": null,
+            "max_weight": null,
+            "repetitions": "30",
+            "repetitions_rounding": null,
+            "repetitions_unit": 3,
+            "rest": "60",
+            "rir": null,
+            "rpe": null,
+            "sets": 3,
+            "slot_entry_id": 28,
+            "text_repr": "3 Sets, 30-60 Seconds 60s rest",
+            "type": "iso",
+            "weight": null,
+            "weight_rounding": null,
+            "weight_unit": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "day": null,
+    "iteration": 4,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-20",
+    "day": null,
+    "iteration": 4,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-21",
+    "day": null,
+    "iteration": 4,
+    "label": null,
+    "slots": []
+  },
+  {
+    "date": "2026-11-22",
+    "day": null,
+    "iteration": 4,
+    "label": null,
+    "slots": []
+  }
+]

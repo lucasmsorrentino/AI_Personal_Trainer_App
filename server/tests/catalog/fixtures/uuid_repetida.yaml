@@ -1,0 +1,25 @@
+# Erro de coerência: exercises[1] repete a UUID de exercises[0] (nomes diferentes,
+# para isolar a regra de UUID única da regra de nome único).
+exercises:
+  - uuid: "030a1214-7efe-4c48-9441-208a452b77cd"
+    name: "Supino reto com halteres"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: iniciante
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true
+  - uuid: "030a1214-7efe-4c48-9441-208a452b77cd"
+    name: "Supino inclinado com halteres"
+    pattern: empurrar_horizontal
+    laterality: bilateral
+    unit: repeticoes
+    equipment: [halteres, banco]
+    level: iniciante
+    loaded_regions: [ombro, cotovelo]
+    allowed_methods: [carga_por_esforco, dupla_progressao]
+    suggested_method: carga_por_esforco
+    can_be_main_lift: true

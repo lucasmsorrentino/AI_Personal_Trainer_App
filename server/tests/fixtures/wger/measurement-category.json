@@ -1,0 +1,72 @@
+{
+  "count": 5,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": "01a1ecd2-5e93-7933-bb64-d126e3166e68",
+      "name": "Body weight",
+      "unit": "kg",
+      "metric_type": "body_weight",
+      "chart_type": null,
+      "chart_config": {},
+      "parent": null,
+      "order": 0,
+      "is_official": true,
+      "dynamic_type": "NONE",
+      "dynamic_params": {}
+    },
+    {
+      "id": "ae0791b3-d842-5786-a84d-1f57c0ff2a9e",
+      "name": "Check-in · dor",
+      "unit": "0-10",
+      "metric_type": "custom",
+      "chart_type": null,
+      "chart_config": {},
+      "parent": null,
+      "order": 0,
+      "is_official": false,
+      "dynamic_type": "NONE",
+      "dynamic_params": {}
+    },
+    {
+      "id": "389b382f-4c64-5ef8-8029-3209ed9a86ac",
+      "name": "Check-in · energia",
+      "unit": "1-5",
+      "metric_type": "custom",
+      "chart_type": null,
+      "chart_config": {},
+      "parent": null,
+      "order": 0,
+      "is_official": false,
+      "dynamic_type": "NONE",
+      "dynamic_params": {}
+    },
+    {
+      "id": "844352ce-5c8d-583b-869b-c80e0ab88dcd",
+      "name": "Check-in · sono",
+      "unit": "1-5",
+      "metric_type": "custom",
+      "chart_type": null,
+      "chart_config": {},
+      "parent": null,
+      "order": 0,
+      "is_official": false,
+      "dynamic_type": "NONE",
+      "dynamic_params": {}
+    },
+    {
+      "id": "3b7dde8f-c419-570c-88ae-a79732853d4a",
+      "name": "Fechamento · esforço geral",
+      "unit": "0-10",
+      "metric_type": "custom",
+      "chart_type": null,
+      "chart_config": {},
+      "parent": null,
+      "order": 0,
+      "is_official": false,
+      "dynamic_type": "NONE",
+      "dynamic_params": {}
+    }
+  ]
+}

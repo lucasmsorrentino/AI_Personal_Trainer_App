@@ -1,0 +1,347 @@
+{
+  "created": "2026-11-08T03:39:19.148622-03:00",
+  "days": [
+    {
+      "config": {},
+      "description": "Membros inferiores",
+      "id": 19,
+      "is_rest": false,
+      "name": "Forca A",
+      "need_logs_to_advance": false,
+      "order": 1,
+      "routine": 7,
+      "slots": [
+        {
+          "comment": "Superset agachamento + terra",
+          "config": {},
+          "day": 19,
+          "entries": [
+            {
+              "class_name": null,
+              "comment": "",
+              "config": {},
+              "exercise": 615,
+              "id": 25,
+              "max_repetitions_configs": [],
+              "max_rest_configs": [],
+              "max_rir_configs": [],
+              "max_set_nr_configs": [],
+              "max_weight_configs": [],
+              "order": 1,
+              "repetition_rounding": null,
+              "repetition_unit": 1,
+              "repetitions_configs": [
+                {
+                  "id": 25,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 25,
+                  "step": "na",
+                  "value": "8.00"
+                }
+              ],
+              "rest_configs": [
+                {
+                  "id": 25,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 25,
+                  "step": "na",
+                  "value": 120
+                }
+              ],
+              "rir_configs": [
+                {
+                  "id": 13,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 25,
+                  "step": "na",
+                  "value": "2.0"
+                }
+              ],
+              "set_nr_configs": [
+                {
+                  "id": 25,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 25,
+                  "step": "na",
+                  "value": 4
+                },
+                {
+                  "id": 26,
+                  "iteration": 4,
+                  "operation": "r",
+                  "repeat": false,
+                  "requirements": null,
+                  "slot_entry": 25,
+                  "step": "na",
+                  "value": 2
+                }
+              ],
+              "slot": 19,
+              "type": "normal",
+              "weight_configs": [],
+              "weight_rounding": null,
+              "weight_unit": 1
+            },
+            {
+              "class_name": null,
+              "comment": "",
+              "config": {},
+              "exercise": 627,
+              "id": 26,
+              "max_repetitions_configs": [],
+              "max_rest_configs": [],
+              "max_rir_configs": [],
+              "max_set_nr_configs": [],
+              "max_weight_configs": [],
+              "order": 2,
+              "repetition_rounding": null,
+              "repetition_unit": 1,
+              "repetitions_configs": [
+                {
+                  "id": 26,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 26,
+                  "step": "na",
+                  "value": "6.00"
+                }
+              ],
+              "rest_configs": [
+                {
+                  "id": 26,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 26,
+                  "step": "na",
+                  "value": 180
+                }
+              ],
+              "rir_configs": [],
+              "set_nr_configs": [],
+              "slot": 19,
+              "type": "normal",
+              "weight_configs": [],
+              "weight_rounding": null,
+              "weight_unit": 1
+            }
+          ],
+          "id": 19,
+          "order": 1
+        },
+        {
+          "comment": "Desenvolvimento 8-12",
+          "config": {},
+          "day": 19,
+          "entries": [
+            {
+              "class_name": null,
+              "comment": "",
+              "config": {},
+              "exercise": 687,
+              "id": 27,
+              "max_repetitions_configs": [
+                {
+                  "id": 13,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 27,
+                  "step": "na",
+                  "value": "12.00"
+                }
+              ],
+              "max_rest_configs": [],
+              "max_rir_configs": [],
+              "max_set_nr_configs": [],
+              "max_weight_configs": [],
+              "order": 1,
+              "repetition_rounding": null,
+              "repetition_unit": 1,
+              "repetitions_configs": [
+                {
+                  "id": 27,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 27,
+                  "step": "na",
+                  "value": "8.00"
+                }
+              ],
+              "rest_configs": [
+                {
+                  "id": 27,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 27,
+                  "step": "na",
+                  "value": 90
+                }
+              ],
+              "rir_configs": [
+                {
+                  "id": 14,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 27,
+                  "step": "na",
+                  "value": "2.0"
+                }
+              ],
+              "set_nr_configs": [
+                {
+                  "id": 27,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 27,
+                  "step": "na",
+                  "value": 3
+                }
+              ],
+              "slot": 20,
+              "type": "normal",
+              "weight_configs": [],
+              "weight_rounding": null,
+              "weight_unit": 1
+            }
+          ],
+          "id": 20,
+          "order": 2
+        }
+      ],
+      "type": "custom"
+    },
+    {
+      "config": {},
+      "description": "",
+      "id": 20,
+      "is_rest": true,
+      "name": "Descanso",
+      "need_logs_to_advance": false,
+      "order": 2,
+      "routine": 7,
+      "slots": [],
+      "type": "custom"
+    },
+    {
+      "config": {},
+      "description": "Empurrar + core",
+      "id": 21,
+      "is_rest": false,
+      "name": "Forca B",
+      "need_logs_to_advance": false,
+      "order": 3,
+      "routine": 7,
+      "slots": [
+        {
+          "comment": "Prancha 30-60s",
+          "config": {},
+          "day": 21,
+          "entries": [
+            {
+              "class_name": null,
+              "comment": "isometria: repeticao em segundos",
+              "config": {},
+              "exercise": 458,
+              "id": 28,
+              "max_repetitions_configs": [
+                {
+                  "id": 14,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 28,
+                  "step": "na",
+                  "value": "60.00"
+                }
+              ],
+              "max_rest_configs": [],
+              "max_rir_configs": [],
+              "max_set_nr_configs": [],
+              "max_weight_configs": [],
+              "order": 1,
+              "repetition_rounding": null,
+              "repetition_unit": 3,
+              "repetitions_configs": [
+                {
+                  "id": 28,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 28,
+                  "step": "na",
+                  "value": "30.00"
+                }
+              ],
+              "rest_configs": [
+                {
+                  "id": 28,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 28,
+                  "step": "na",
+                  "value": 60
+                }
+              ],
+              "rir_configs": [],
+              "set_nr_configs": [
+                {
+                  "id": 28,
+                  "iteration": 1,
+                  "operation": "r",
+                  "repeat": true,
+                  "requirements": null,
+                  "slot_entry": 28,
+                  "step": "na",
+                  "value": 3
+                }
+              ],
+              "slot": 21,
+              "type": "iso",
+              "weight_configs": [],
+              "weight_rounding": null,
+              "weight_unit": 1
+            }
+          ],
+          "id": 21,
+          "order": 1
+        }
+      ],
+      "type": "custom"
+    }
+  ],
+  "description": "Rotina gravada pelo T-008 para validar a API 2.7",
+  "end": "2026-11-22",
+  "fit_in_week": true,
+  "id": 7,
+  "name": "T-008 mesociclo de prova",
+  "start": "2026-10-26"
+}

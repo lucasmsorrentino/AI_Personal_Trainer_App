@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "current_streak": 2,
+      "earliest_workout_time": null,
+      "id": 1,
+      "last_complete_weekend_date": null,
+      "last_updated": "2026-11-08T03:39:21.802180-03:00",
+      "last_workout_date": "2026-10-27",
+      "latest_workout_time": null,
+      "longest_streak": 2,
+      "total_weight_lifted": "4400.00",
+      "total_workouts": 7,
+      "weekend_workout_streak": 0,
+      "worked_out_jan_1": false
+    }
+  ]
+}

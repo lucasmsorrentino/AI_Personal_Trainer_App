@@ -1,0 +1,195 @@
+# ═════════════════════════════════════════════════════════════════════════════
+# Perfil do atleta — AI Personal Trainer (F1)
+#
+# Como usar: copie este arquivo para «profile.yaml» (o caminho fica em
+# COACH_PROFILE_PATH no .env) e preencha com os SEUS dados. O profile.yaml
+# fica fora do git: dado pessoal não é produto.
+#
+# O primeiro plano de treino só nasce quando o perfil está COMPLETO — o que
+# ainda falta aparece quando o Coach lê o arquivo. Comente ou apague o que
+# ainda não souber: perfil incompleto não dá erro, só segura o plano.
+#
+# Atenção ao editar à mão: a mesma chave duas vezes num mesmo nível derruba a
+# leitura, e o erro diz a chave e a linha da repetida.
+#
+# Privacidade: a IA que monta o plano recebe SÓ a faixa de idade, a
+# experiência, os objetivos, os treinos por semana, os minutos, os equipamentos, as
+# restrições, a ênfase do corpo e, se preenchidas, a filosofia e a prioridade da
+# fase. Nome, e-mail e data de nascimento (se preenchidos abaixo) ficam neste
+# arquivo e nunca são enviados para lugar nenhum.
+# ═════════════════════════════════════════════════════════════════════════════
+
+# ── Identificação (opcional: o Coach ignora e a IA nunca vê) ──────────────────
+
+nome: Lucas Exemplo da Silva
+email: lucas.exemplo@exemplo.com
+data_nascimento: 1989-04-01
+
+# ── Sobre você ─────────────────────────────────────────────────────────────────
+
+# Idade em anos completos.
+idade: 37
+
+# Altura em centímetros.
+altura_cm: 178
+
+# Experiência com treino de força: iniciante | intermediario | avancado
+experiencia: intermediario
+
+# ── Objetivos, com peso de 1 (pouco importante) a 5 (muito importante) ────────
+# Os nomes são livres; a IA usa os pesos para priorizar. Exemplos comuns:
+# forca_geral, equilibrio, mobilidade, recomposicao_corporal, saude_longevidade.
+objetivos:
+  forca_geral: 5
+  equilibrio: 4
+  saude_longevidade: 3
+  recomposicao_corporal: 2
+
+# ── Filosofia de treino e prioridade da fase (opcional) ────────────────────────
+#
+# filosofia: o que guia o seu treino no longo prazo — vale para qualquer
+# fase do seu jeito de treinar.
+# prioridade_atual: o que mais importa AGORA, na fase atual.
+#
+# A IA que monta o plano lê os dois textos ao planejar. Quando a fase
+# passa, a prioridade muda — e os pesos dos objetivos lá em cima podem
+# acompanhar essa mudança, se você quiser.
+#
+# Os dois textos vão para a IA exatamente como escritos: não ponha nome,
+# contato ou outro dado que identifique você.
+filosofia: força, mobilidade e equilíbrio para a vida toda
+prioridade_atual: voltar à rotina depois de uma pausa
+
+# ── Ênfase do corpo (opcional) ─────────────────────────────────────────────────
+#
+# Ênfase do corpo no plano: pernas, equilibrado (o padrão, sem o campo) ou tronco —
+# a escolhida ganha mais séries na volta. Para saúde e autonomia para a vida toda,
+# prefira «pernas»: a força das pernas está entre os melhores sinais de
+# independência ao envelhecer, e o tronco segue no plano em qualquer opção.
+enfase: pernas
+
+# ── Agenda ─────────────────────────────────────────────────────────────────────
+
+# Quantos treinos por semana você espera fazer, de 1 a 7. O plano é uma
+# sequência de treinos (Treino A, B, C, …), sem dia da semana: o próximo é
+# sempre o seguinte ao último feito, no dia em que você puder treinar. Este
+# número só estima o calendário; sem ele, vale 3. (O perfil antigo, com a
+# lista «dias», ainda carrega: a contagem dos dias vira os treinos por semana.)
+treinos_por_semana: 3
+
+# Minutos por sessão, contando o aquecimento. A sessão-modelo do método pede
+# de 50 a 70 minutos.
+minutos_por_sessao: 60
+
+# ── Equipamentos ───────────────────────────────────────────────────────────────
+
+# O que você tem à mão. Válidos: barra, anilhas, rack, banco, halteres,
+# kettlebell, barra_fixa, paralelas, elastico, polia, caixa, fita_de_suspensao.
+# (Exercício que usa só o peso do corpo não precisa de nada desta lista.)
+equipamentos: [barra, anilhas, rack, banco, halteres, barra_fixa, elastico]
+
+# A menor anilha que você tem, em kg. As cargas são arredondadas para
+# múltiplos dela; o padrão de mercado é 1,25.
+incremento_anilha_kg: 1.25
+
+# O menor salto entre halteres disponíveis, em kg (comum ser 2, 2,5 ou 4).
+incremento_halter_kg: 2.0
+
+# ── Restrições e lesões (opcional) ─────────────────────────────────────────────
+#
+# Cada item aponta a região e uma nota dizendo o que evitar, em linguagem
+# simples. Regiões válidas: pescoco, ombro, cotovelo, punho_mao,
+# coluna_toracica, coluna_lombar, quadril, joelho, tornozelo_pe.
+#
+# bloqueia: true (o padrão) — a região é proibida: nenhum exercício que
+# carrega a região entra no plano.
+# bloqueia: false — a restrição só avisa: o exercício da região pode entrar
+# no plano, executado com cuidado, e toda semana a IA inclui prevenção
+# para a região (no ombro: manguito, escápulas e mobilidade torácica).
+restricoes:
+  - regiao: ombro
+    nota: cirurgia do manguito em 2024; nada de erguer o braço acima da cabeça
+    bloqueia: true
+  - regiao: joelho
+    nota: desconforto ao descer fundo no agachamento; ficar na amplitude confortável
+    bloqueia: false
+
+# ── Exercícios vetados (opcional) ──────────────────────────────────────────────
+#
+# O número é o UUID do exercício no catálogo (o mesmo número em qualquer
+# instalação do wger). O valor abaixo é fictício: troque pelos exercícios que
+# você não quer ver no plano de jeito nenhum.
+exercicios_excluidos:
+  - 6b0f3b47-2f9f-4a2e-8f0e-0c9f6a1b3d21
+
+# ── Ajustes finos do método (opcional; só mexa se quiser fugir do padrão) ──────
+#
+# O motor já vem calibrado com os valores da metodologia. Deixe a seção como
+# está (vazia) para seguir o padrão — e o padrão acompanha melhorias futuras.
+# Descomente APENAS a linha que quer mudar: o resto continua no padrão.
+# Cada linha traz o valor padrão entre parênteses e o significado em
+# linguagem simples.
+
+balance_thresholds: # vazio = tudo no padrão
+  # Séries de puxar em relação às de empurrar (padrão 1.0 = puxar pelo menos
+  # tanto quanto empurrar).
+  #min_pull_to_push_ratio: 1.0
+  # Diferença máxima entre o treino de joelho e o de quadril (padrão 0.20 =
+  # no máximo 20% de diferença entre os dois).
+  #max_knee_hip_imbalance: 0.20
+  # Diferença que bloqueia de vez o treino de joelho × quadril (padrão 0.28 =
+  # 28%): entre 20% e 28% o validador só avisa, sem reprovar o plano.
+  #block_knee_hip_imbalance: 0.28
+  # Fatia mínima das séries de perna treinando um lado por vez (padrão 0.333
+  # = pelo menos um terço).
+  #min_unilateral_leg_share: 0.333
+  # Todo treino tem carregamento ou anti-rotação (padrão true = sim).
+  #carry_or_anti_rotation_every_session: true
+  # Todo treino começa com equilíbrio e mobilidade no aquecimento (padrão
+  # true = sim).
+  #balance_and_mobility_in_prep: true
+  # Não repetir o mesmo tipo de exercício pesado em treinos seguidos da
+  # sequência; o último e o primeiro também contam como seguidos (padrão
+  # true = não repete).
+  #forbid_same_strength_pattern_on_consecutive_days: true
+  # Na regra acima, agachamento (joelho) e terra (quadril) contam como o mesmo
+  # tipo de exercício pesado, «pernas»: nada de perna pesada em treinos
+  # seguidos (padrão true = contam juntos; false = só o mesmo tipo repetido
+  # conta, e agachamento num treino com terra no seguinte passa).
+  #legs_count_as_one_strength_pattern: true
+
+plan_limits: # vazio = tudo no padrão
+  # Semanas de progressão do mesociclo, mínima e máxima (padrão 4 e 6).
+  #progression_weeks_min: 4
+  #progression_weeks_max: 6
+  # Exercícios «base» por treino (agachamento, terra, supino...), mínimo e
+  # máximo (padrão 1 e 2).
+  #strength_main_lifts_min: 1
+  #strength_main_lifts_max: 2
+  # Séries de cada exercício base (padrão 3 a 5).
+  #strength_sets_min: 3
+  #strength_sets_max: 5
+  # Repetições por série nos exercícios base (padrão 3 a 6).
+  #strength_reps_min: 3
+  #strength_reps_max: 6
+  # Repetições que devem sobrar ao parar a série, o talo do RIR (padrão 2 a
+  # 3: parar a série com 2 ou 3 repetições na reserva).
+  #strength_rir_min: 2
+  #strength_rir_max: 3
+  # Repetições por lado nos exercícios de um lado só (padrão 6 a 12).
+  #unilateral_reps_min: 6
+  #unilateral_reps_max: 12
+  # Segundos que cada exercício de preparo soma na estimativa de duração
+  # (padrão 280, a medida de 24/11/2026).
+  #prep_seconds_per_exercise: 280
+  # Segundos que cada série fora do preparo soma além do trabalho e do descanso:
+  # arrumar a carga, marcar a série (padrão 60).
+  #set_overhead_seconds: 60
+  # Segundos contados por repetição na estimativa de duração do treino
+  # (padrão 4).
+  #seconds_per_rep: 4
+  # Segundos de troca de exercício na estimativa de duração (padrão 60).
+  #transition_seconds: 60
+  # Folga da estimativa de duração sobre o teto (padrão 0.05 = 5%): passar do
+  # teto por até 5% só gera aviso, sem reprovar o plano.
+  #duration_tolerance: 0.05

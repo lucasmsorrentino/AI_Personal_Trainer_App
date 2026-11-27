@@ -1,0 +1,158 @@
+{
+  "intensity": {
+    "daily": {
+      "2026-10-26": {
+        "exercises": {
+          "615": 0.8054000000000001
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 0.8054000000000001
+        },
+        "total": "0.81",
+        "upper_body": "0.00"
+      }
+    },
+    "iteration": {
+      "1": {
+        "exercises": {
+          "615": 0.8054000000000001
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 0.8054000000000001
+        },
+        "total": "0.81",
+        "upper_body": "0.00"
+      }
+    },
+    "mesocycle": {
+      "exercises": {
+        "615": 0.8054000000000001
+      },
+      "lower_body": "0.00",
+      "muscle": {
+        "10": 0.8054000000000001
+      },
+      "total": "0.81",
+      "upper_body": "0.00"
+    },
+    "weekly": {
+      "44": {
+        "exercises": {
+          "615": 0.8054000000000001
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 0.8054000000000001
+        },
+        "total": "0.81",
+        "upper_body": "0.00"
+      }
+    }
+  },
+  "sets": {
+    "daily": {
+      "2026-10-26": {
+        "exercises": {
+          "615": 1.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 1.0
+        },
+        "total": "1.00",
+        "upper_body": "0.00"
+      }
+    },
+    "iteration": {
+      "1": {
+        "exercises": {
+          "615": 1.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 1.0
+        },
+        "total": "1.00",
+        "upper_body": "0.00"
+      }
+    },
+    "mesocycle": {
+      "exercises": {
+        "615": 1.0
+      },
+      "lower_body": "0.00",
+      "muscle": {
+        "10": 1.0
+      },
+      "total": "1.00",
+      "upper_body": "0.00"
+    },
+    "weekly": {
+      "44": {
+        "exercises": {
+          "615": 1.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 1.0
+        },
+        "total": "1.00",
+        "upper_body": "0.00"
+      }
+    }
+  },
+  "volume": {
+    "daily": {
+      "2026-10-26": {
+        "exercises": {
+          "615": 480.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 480.0
+        },
+        "total": "480.00",
+        "upper_body": "0.00"
+      }
+    },
+    "iteration": {
+      "1": {
+        "exercises": {
+          "615": 480.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 480.0
+        },
+        "total": "480.00",
+        "upper_body": "0.00"
+      }
+    },
+    "mesocycle": {
+      "exercises": {
+        "615": 480.0
+      },
+      "lower_body": "0.00",
+      "muscle": {
+        "10": 480.0
+      },
+      "total": "480.00",
+      "upper_body": "0.00"
+    },
+    "weekly": {
+      "44": {
+        "exercises": {
+          "615": 480.0
+        },
+        "lower_body": "0.00",
+        "muscle": {
+          "10": 480.0
+        },
+        "total": "480.00",
+        "upper_body": "0.00"
+      }
+    }
+  }
+}

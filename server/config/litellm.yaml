@@ -1,0 +1,67 @@
+# Aliases de tarefa → modelo. Nomes de modelo vivem SÓ neste arquivo: o código
+# pede o alias da tarefa (planner, chat, report), nunca o nome do modelo.
+#
+# Endpoint e modo de saída vêm do spike T-010 (docs/spikes/S-zai-saida-estruturada.md):
+# a chave do plano usa o endpoint dedicado do Coding Plan. A chave nunca fica no
+# git: cada entrada referencia a variável de ambiente com os.environ/<NOME>.
+#
+# Preço é opcional (input_cost_per_token / output_cost_per_token, USD por token —
+# ex.: 0.000002 = 2 USD por milhão): serve só para o custo de referência em
+# llm_call, porque o uso real é coberto pelo plano do assinante (P-05). No
+# planner (Claude desde o T-188) o preço é o custo real do crédito da Anthropic.
+model_list:
+  - model_name: planner
+    litellm_params:
+      # Decisão do Lucas, 25/11/2026: o Claude Opus 5.5 passa a ser o padrão do
+      # planejador (T-188), depois da medida do T-136 — 8/10 planos válidos na
+      # 1ª tentativa contra 6/10 do GLM-5.3, 3 violações contra 43 e US$ 0,69
+      # por plano aceito. Modo de saída, max_tokens, timeout e preço são os do
+      # config/litellm-claude.yaml, o YAML que a medida usou. O raciocínio do
+      # Opus conta como saída e thinking: disabled dá 400: o parâmetro não
+      # aparece aqui.
+      model: anthropic/claude-opus-5-5
+      api_base: https://api.anthropic.com
+      api_key: os.environ/ANTHROPIC_API_KEY
+      input_cost_per_token: 0.000004
+      output_cost_per_token: 0.00002
+      max_tokens: 64000
+      timeout: 900
+      structured_output: output_config
+    fallbacks:
+      # Falha do Claude (timeout, erro do provedor, limite, crédito acabado)
+      # cai no GLM-5.4 da Z.ai; se ele falhar, no Flash, como hoje.
+      - planner-fallback-glm54
+      - planner-fallback
+  - model_name: planner-fallback-glm54
+    litellm_params:
+      # A reserva do planner desde o T-188: o GLM-5.4 da Z.ai no endpoint do
+      # Coding Plan, com o thinking desligado e a folga de tokens do GLM de
+      # hoje (recomendação do T-010 para o mesociclo completo).
+      model: zai/glm-5.4
+      api_base: https://api.z.ai/api/coding/paas/v4
+      api_key: os.environ/ZAI_API_KEY
+      thinking:
+        type: disabled
+      # O LiteLLM do lock não conhece o glm-5.4 e recusaria o thinking (T-194).
+      allowed_openai_params: [thinking]
+      max_tokens: 32000
+      timeout: 600
+  - model_name: planner-fallback
+    litellm_params:
+      model: zai/glm-5.3-flash
+      api_base: https://api.z.ai/api/coding/paas/v4
+      api_key: os.environ/ZAI_API_KEY
+      # Folga do GLM, como a da reserva acima: sem isso o fallback corta no
+      # padrão do provedor.
+      max_tokens: 32000
+      timeout: 600
+  - model_name: chat
+    litellm_params:
+      model: zai/glm-5.3-flash
+      api_base: https://api.z.ai/api/coding/paas/v4
+      api_key: os.environ/ZAI_API_KEY
+  - model_name: report
+    litellm_params:
+      model: zai/glm-5.3
+      api_base: https://api.z.ai/api/coding/paas/v4
+      api_key: os.environ/ZAI_API_KEY

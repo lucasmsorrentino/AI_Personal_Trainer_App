@@ -1,0 +1,12 @@
+{
+  "_nota": "Fixture sintética criada no T-021 como exemplo do formato; substitua por uma resposta real gravada com COACH_LLM_GRAVAR=1.",
+  "alias": "planner",
+  "response": {
+    "text": "{\"label\": \"Base geral 1\", \"duration_weeks\": 5, \"days\": []}",
+    "tokens_input": 632,
+    "tokens_output": 9158,
+    "latency_s": 63.0,
+    "cost_usd": null,
+    "model": "zai/glm-5.3"
+  }
+}

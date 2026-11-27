@@ -1,0 +1,13 @@
+{
+  "comment": "isometria: repeticao em segundos",
+  "config": {},
+  "exercise": 458,
+  "id": 28,
+  "order": 1,
+  "repetition_rounding": null,
+  "repetition_unit": 3,
+  "slot": 21,
+  "type": "iso",
+  "weight_rounding": null,
+  "weight_unit": 1
+}

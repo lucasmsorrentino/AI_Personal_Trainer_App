@@ -1,0 +1,11 @@
+{
+  "config": {},
+  "description": "Membros inferiores",
+  "id": 19,
+  "is_rest": false,
+  "name": "Forca A",
+  "need_logs_to_advance": false,
+  "order": 1,
+  "routine": 7,
+  "type": "custom"
+}

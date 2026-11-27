@@ -1,0 +1,12 @@
+{
+  "_nota": "Sintética (T-023): texto livre, sem JSON; a camada 1 recusa com schema.json_invalido.",
+  "alias": "planner",
+  "response": {
+    "text": "Claro! Aqui vai uma ideia de treino: agachamento, supino e remada, três vezes por semana. Bons treinos!",
+    "tokens_input": 8803,
+    "tokens_output": 31,
+    "latency_s": 3.4,
+    "cost_usd": null,
+    "model": "zai/glm-5.3"
+  }
+}
